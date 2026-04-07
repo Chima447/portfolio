@@ -2,7 +2,6 @@
     --theme-color: #3E8ED0;
     ---theme-gradient:linear-gradient(90deg, #3E8ED0 0, #46fcc0 100%);
     --body: white;
-    --txt-color: #65587E;
     --accent: #eff5fb;
     --shadow: 0 25px 90px rgba(50, 33, 83, 0.08);
     --fontsize-1:clamp(1.75rem, calc(.75rem + 3.5vw), 3.5rem);
@@ -13,10 +12,13 @@ body {
     font-family: 'Montserrat', sans-serif;
 }
 
+
 html {
     scroll-behavior: smooth;
 }
-
+.debug{
+    border:3px solid red
+}
 .theme-bg{
     background-image: var(---theme-gradient);
 }
@@ -44,9 +46,6 @@ html {
     
 }
 
-body {
-    color: var(--txt-color)
-}
 
 #keydiff .media{
     min-width: 305px;
@@ -504,18 +503,18 @@ form {
 @media(prefers-color-scheme:dark) {
     :root {
         --body:  #0d1117;;
-        --txt-color: #d1d1d1ee;
         --accent: #eff5fb84;
     }
 
     .tag {
-        outline: 1px solid var(--theme-color)
+        color: #fff;
+        outline: 1px solid #fff
     }
 
     .card-content,
     .subtitle,
     .title {
-        color: var(--txt-color)
+        color: #fff
     }
 
     strong {

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3E8ED0">
+  <title>Contact</title>
+  <link rel="shortcut icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/1.0.3/css/bulma.min.css"
+    integrity="sha512-4EnjWdm80dyWrJ7rh/tlhNt6fJL52dSDSHNEqfdVmBLpJLPrRYnFa+Kn4ZZL+FRkDL5/7lAXuHylzJkpzkSM2A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/port_css.css">
+</head>
+
+<body>
+  <nav class="navbar is-fixed-top has-shadow smooth-transition" id="navbar" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item ml-2" href="/index.html">
+        <span class="theme-bg has-text-white is-size-4 p-2 is-round">D</span>
+      </a>
+
+      <a role="button" id="burger" class="navbar-burger burger smooth-transition" aria-label="menu" aria-expanded="false"
+        data-target="navbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="navbarMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item " id="home" href="/index.html">
+          Home &nbsp;<i class='bx bxs-home'></i>
+        </a>
+
+        <a href="#about" class="navbar-item">
+          About &nbsp;<i class="fa-solid fa-question"></i>
+        </a>
+
+        <a href="#skills" class="navbar-item">
+          Skills &nbsp;<i class="fa-solid fa-screwdriver-wrench"></i>
+        </a>
+        <a href="#services" class="navbar-item">
+          Services &nbsp;<i class="fa-solid fa-book"></i>
+        </a>
+        <a href="#portfolio" class="navbar-item">
+          Portfolio &nbsp;<i class="fa-solid fa-book"></i>
+        </a>
+        <a href="./contact.html" class="navbar-item">
+          contact info &nbsp;<i class='bx bxs-phone'></i>
+        </a>
+
+      </div>
+
+    </div>
+  </nav>
+  <section id="contact" class="section mt-6">
+    <div class="container">
+      
+      <div class="columns">
+        <div class="column">
+          <div class="mapouter">
+            <div class="gmap_canvas">
+              <iframe id="gmap_canvas"
+                src="https://www.google.com/maps/embed/v1/place?q=Mararaba,+Karu,+Nigeria&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
+                frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+
+            </div>
+          </div>
+        </div>
+        <div class="column">
+          <div class="notification is-danger is-light is-hidden">
+            <button onclick="this.parentNode.remove()" class="delete"></button>
+            <span id="errMsg"></span>
+          </div>
+          <form class="p-2" id="cForm">
+            <div class="input-container">
+              <input type="text" id="fname" placeholder="name">
+              <label for="">
+                Full Name <i class="fas fa-user"></i>
+              </label>
+            </div>
+            <div class="input-container">
+              <input type="email" id="email" placeholder="email">
+              <label for="">
+                Email Address <i class="fas fa-envelope"></i>
+              </label>
+            </div>
+            <div class="input-container">
+              <textarea name="" id="msg" placeholder="message"></textarea>
+              <label for="">
+                Message <i class="fas fa-pen"></i>
+              </label>
+            </div>
+
+            <button class="button is-fullwidth theme-bg py-3 mt-4 has-text-white"> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <footer class="footer has-background-black">
+      <div class="columns is-vcentered">
+        <div class="column">
+          <div class="is-flex row is-centeredY">
+            <img height="100" width="100" src="img/android-chrome-192x192.png" alt="Daniel logo">
+            <span class="title is-4 has-text-white">Daniel Ekwueme</span>
+          </div>
+         
+
+        </div>
+        <div class="column">
+           <div class="is-flex is-flex-direction-row social-icons">
+            <a rel="noopener noreferrer">
+              <span class="icon">
+                <i class="fa-brands fa-twitter"></i>
+              </span>
+            </a>
+            <a href="https://wa.me/2347032259570" rel="noopener noreferrer" target="_blank">
+              <span class="icon">
+                <i class="fa-brands fa-whatsapp"></i>
+              </span>
+            </a>
+            <a href="https://facebook.com/daniel.ekwueme.33" rel="noopener noreferrer" target="_blank">
+              <span class="icon">
+                <i class="fa-brands fa-facebook"></i>
+              </span>
+            </a>
+            <a href="https://www.linkedin.com/in/daniel-ekwueme/" target="_blank" rel="noopener noreferrer">
+              <span class="icon">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </span>
+            </a>
+          </div>
+         
+        </div>
+      </div>
+      <div class="columns">
+         <div class="column">
+            Copyrite 2025 &copy; Daniel Ekwueme. All rights reserved.
+          </div>
+
+          <div class="column">
+              <div class="">
+          
+            <i class="fa-solid fa-phone"></i>
+             :&nbsp;
+            <a class="is-underlined has-text-grey" href="tel:+2347032259570">+2347032259570</a>
+            &nbsp; |
+          
+          
+            <i class="fa-solid fa-envelope"></i>&nbsp; :
+            <a class="is-underlined has-text-grey" href="mailto:chimadaniel447@gmail.com ">
+              chimadaniel447@gmail.com
+            </a>
+           </div>
+
+
+          </div>
+          
+      </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js"
+    integrity="sha512-aVKKRRi/Q/YV+4mjoKBsE4x3H+BkegoM/em46NNlCqNTmUYADjBbeNefNxYV7giUp0VxICtqdrbqU7iVaeZNXA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="js/script.js" async></script>
+</body>
+
+</html>
